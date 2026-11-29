@@ -10,10 +10,10 @@ AOS.init({
 const typed = new Typed('.multiple-text', {
     strings: [
         'Full Stack Developer',
-        'B.Tech CSE Student (CGPA 9.38)',
-        'College Rank 1 Holder',
-        'Technical Lead',
-        'DSA Problem Solver (500+ Solved)'
+        'Computer Science Student',
+        'Problem Solver (500+ DSA)',
+        'College Rank 1 Holder (CGPA 9.38)',
+        'Technical Lead @ Oyster Kode Club'
     ],
     typeSpeed: 60,
     backSpeed: 45,

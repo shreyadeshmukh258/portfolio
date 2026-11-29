@@ -17,16 +17,16 @@
                         heading: ['"Times New Roman"', 'Times', 'serif'],
                     },
                     colors: {
-                        dark: '#070708',
+                        dark: '#080808',
                         darker: '#0a0a0d',
-                        card: '#121215',
-                        cardHover: '#18181f',
+                        card: '#121214',
+                        cardHover: '#18181b',
                         orange: {
                             400: '#fb923c',
-                            500: '#f97316',
+                            500: '#FF7900',
                             600: '#ea580c',
-                            primary: '#ff6b00',
-                            glow: '#ff8522',
+                            primary: '#FF7900',
+                            glow: '#ff8c1a',
                         }
                     }
                 }
@@ -46,33 +46,32 @@
     <!-- Custom Black & Orange Theme CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-[#070708] text-slate-100 antialiased relative selection:bg-[#ff6b00] selection:text-black">
+<body class="bg-[#080808] text-[#F5F5F5] antialiased relative selection:bg-[#FF7900] selection:text-black">
 
-    <!-- Background Ambient Orange Glow Blobs -->
-    <div class="orange-glow-blob blob-hero"></div>
+    <!-- Ambient Background Accents -->
     <div class="orange-glow-blob blob-mid"></div>
     <div class="orange-glow-blob blob-bottom"></div>
 
     <!-- Navigation Bar -->
-    <header class="fixed w-full top-0 z-50 glass-panel border-b border-orange-500/10">
+    <header class="fixed w-full top-0 z-50 glass-panel border-b border-[#222222]">
         <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
             <a href="#" class="text-2xl font-bold tracking-wider font-heading group">
-                <span class="text-white">Shreya</span><span class="text-[#ff6b00] group-hover:scale-125 inline-block transition-transform duration-300">.</span>
+                <span class="text-white">Shreya</span><span class="text-[#FF7900] group-hover:scale-125 inline-block transition-transform duration-300">.</span>
             </a>
             
             <nav class="hidden md:flex items-center space-x-7 text-sm font-medium text-slate-300">
-                <a href="#home" class="hover:text-[#ff6b00] transition-colors">Home</a>
-                <a href="#about" class="hover:text-[#ff6b00] transition-colors">About</a>
-                <a href="#skills" class="hover:text-[#ff6b00] transition-colors">Tech Stack</a>
-                <a href="#projects" class="hover:text-[#ff6b00] transition-colors">Projects</a>
-                <a href="#experience" class="hover:text-[#ff6b00] transition-colors">Experience</a>
-                <a href="#achievements" class="hover:text-[#ff6b00] transition-colors">Achievements</a>
-                <a href="#contact" class="hover:text-[#ff6b00] transition-colors">Contact</a>
+                <a href="#home" class="text-white border-b-2 border-[#FF7900] pb-1 font-semibold">Home</a>
+                <a href="#about" class="hover:text-[#ff6b00] transition-colors pb-1">About</a>
+                <a href="#skills" class="hover:text-[#ff6b00] transition-colors pb-1">Tech Stack</a>
+                <a href="#projects" class="hover:text-[#ff6b00] transition-colors pb-1">Projects</a>
+                <a href="#experience" class="hover:text-[#ff6b00] transition-colors pb-1">Experience</a>
+                <a href="#achievements" class="hover:text-[#ff6b00] transition-colors pb-1">Achievements</a>
+                <a href="#contact" class="hover:text-[#ff6b00] transition-colors pb-1">Contact</a>
             </nav>
 
             <div class="hidden md:flex items-center space-x-4">
-                <a href="#contact" class="btn-orange px-5 py-2 rounded-full text-xs uppercase tracking-wider font-bold">
-                    Hire Me
+                <a href="#contact" class="btn-orange px-6 py-2.5 rounded-full text-xs uppercase tracking-wider font-bold">
+                    HIRE ME
                 </a>
             </div>
 
@@ -98,121 +97,73 @@
     </header>
 
     <!-- Hero Section -->
-    <section id="home" class="min-h-screen flex items-center justify-center pt-28 pb-16 px-6 bg-grid-pattern">
-        <div class="max-w-7xl w-full flex flex-col-reverse lg:flex-row items-center justify-between gap-12">
+    <section id="home" class="min-h-screen flex items-center justify-center pt-28 pb-16 px-6 bg-[#080808] relative overflow-hidden">
+        <div class="max-w-7xl w-full flex flex-col-reverse lg:flex-row items-center justify-between gap-12 lg:gap-16">
             
             <!-- Left Text Content -->
-            <div class="flex-1 space-y-6 text-center lg:text-left" data-aos="fade-right">
+            <div class="flex-1 space-y-6 text-center lg:text-left z-10" data-aos="fade-right">
                 
                 <!-- Status Badge -->
-                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-orange-500/10 border border-orange-500/30 text-orange-400 text-xs font-semibold tracking-wide">
-                    <span class="w-2 h-2 rounded-full bg-[#ff6b00] animate-pulse"></span>
-                    <span>B.Tech CSE Student (CGPA 9.38) • Rank 1</span>
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#121214]/90 border border-[#2e261f] text-[#FF7900] text-xs font-semibold tracking-wide">
+                    <span class="w-2 h-2 rounded-full bg-[#FF7900]"></span>
+                    <span>B.Tech CSE Student ( CGPA 9.38 ) • Rank 1</span>
                 </div>
 
                 <div class="space-y-2">
-                    <p class="text-slate-400 text-lg font-medium">Hello, I'm</p>
-                    <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight font-heading leading-tight">
-                        Shreya <span class="text-orange-gradient">Deshmukh</span>
+                    <p class="text-[#A0A0A0] text-lg font-medium">Hello, I'm</p>
+                    <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight font-heading leading-tight text-[#F5F5F5]">
+                        Shreya <span class="text-[#FF7900]">Deshmukh</span>
                     </h1>
-                    <h2 class="text-xl sm:text-2xl lg:text-3xl font-semibold text-slate-300 flex items-center justify-center lg:justify-start gap-2 pt-1">
+                    <h2 class="text-xl sm:text-2xl lg:text-3xl font-semibold text-[#F5F5F5] flex items-center justify-center lg:justify-start gap-2 pt-1">
                         <span>I am a</span>
-                        <span class="multiple-text text-[#ff6b00] font-bold"></span>
+                        <span class="multiple-text text-[#FF7900] font-bold"></span>
                     </h2>
                 </div>
 
-                <p class="text-slate-400 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
-                    Computer Science Engineering student at <strong>Rajarambapu Institute of Technology (RIT)</strong> with an outstanding <strong>CGPA of 9.38</strong> (College Rank 1). Passionate about Full Stack Development (Node.js, Express, MongoDB, React), solving complex Data Structures & Algorithms, and leading tech initiatives.
+                <p class="text-[#A0A0A0] text-base sm:text-lg leading-relaxed max-w-xl mx-auto lg:mx-0">
+                    Computer Science Engineering student at <strong class="text-white font-normal">Rajarambapu Institute of Technology (RIT)</strong> with an outstanding <strong class="text-[#FF7900] font-normal">CGPA of 9.38</strong> (College Rank 1). Passionate about Full Stack Development (Node.js, Express, MongoDB, React), solving complex Data Structures &amp; Algorithms, and leading tech initiatives.
                 </p>
-
-                <!-- Key Highlights Row -->
-                <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2 max-w-lg mx-auto lg:mx-0">
-                    <div class="p-3 rounded-xl bg-[#111115] border border-orange-500/15 text-center">
-                        <div class="text-xl font-bold text-[#ff6b00]">9.38</div>
-                        <div class="text-xs text-slate-400 uppercase tracking-wider">CGPA (Rank 1)</div>
-                    </div>
-                    <div class="p-3 rounded-xl bg-[#111115] border border-orange-500/15 text-center">
-                        <div class="text-xl font-bold text-[#ff6b00]">500+</div>
-                        <div class="text-xs text-slate-400 uppercase tracking-wider">DSA Solved</div>
-                    </div>
-                    <div class="p-3 rounded-xl bg-[#111115] border border-orange-500/15 text-center col-span-2 sm:col-span-1">
-                        <div class="text-xl font-bold text-[#ff6b00]">Techinical Lead</div>
-                        <div class="text-xs text-slate-400 uppercase tracking-wider">Oyster Kode Club</div>
-                    </div>
-                </div>
 
                 <!-- Action CTA Buttons -->
                 <div class="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-4">
                     <a href="#projects" class="btn-orange px-8 py-3.5 rounded-full font-bold text-sm tracking-wide flex items-center gap-2">
                         <span>View Projects</span>
-                        <i class="fa-solid fa-arrow-down text-xs"></i>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
                     </a>
                     <a href="#contact" class="btn-orange-outline px-8 py-3.5 rounded-full font-semibold text-sm tracking-wide flex items-center gap-2">
                         <span>Contact Me</span>
-                        <i class="fa-solid fa-paper-plane text-xs"></i>
+                        <i class="fa-regular fa-envelope text-xs text-[#FF7900]"></i>
                     </a>
-                    <button onclick="openResumeModal()" class="px-5 py-3.5 rounded-full bg-slate-900/80 hover:bg-slate-800 border border-slate-700/80 text-slate-300 hover:text-white text-sm font-semibold transition flex items-center gap-2">
-                        <i class="fa-solid fa-file-pdf text-[#ff6b00]"></i>
+                    <button onclick="openResumeModal()" class="px-7 py-3.5 rounded-full bg-[#141416] hover:bg-[#1c1c20] border border-[#2a2a2e] text-[#D0D0D0] text-sm font-semibold transition flex items-center gap-2">
+                        <i class="fa-regular fa-file-lines text-[#FF7900]"></i>
                         <span>Resume</span>
                     </button>
                 </div>
 
                 <!-- Social Icons / Coding Handles with Official Logos -->
                 <div class="pt-4 flex items-center justify-center lg:justify-start gap-3">
-                    <!-- USER LINK HERE: Add your LinkedIn profile URL below in href -->
-                    <a href="#" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-[#121215] border border-orange-500/20 flex items-center justify-center p-2 hover:border-[#0076b2] hover:bg-[#0076b2]/20 transition-all duration-300 shadow-md hover:scale-110" title="LinkedIn Profile">
-                        <img src="assets/logos/linkedin.svg" alt="LinkedIn" class="w-full h-full object-contain">
-                    </a>
-
-                    <!-- USER LINK HERE: Add your GitHub profile URL below in href -->
-                    <a href="#" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-[#121215] border border-orange-500/20 flex items-center justify-center p-2 hover:border-white hover:bg-white/20 transition-all duration-300 shadow-md hover:scale-110" title="GitHub Profile">
+                    <a href="https://github.com/shreyadeshmukh258" target="_blank" rel="noopener noreferrer" class="w-11 h-11 rounded-full bg-[#141416] border border-[#262626] flex items-center justify-center p-2.5 hover:border-white hover:bg-white/10 transition-all duration-300 shadow-md hover:scale-110" title="GitHub Profile">
                         <img src="assets/logos/github.svg" alt="GitHub" class="w-full h-full object-contain">
                     </a>
 
-                    <!-- USER LINK HERE: Add your LeetCode profile URL below in href -->
-                    <a href="#" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-[#121215] border border-orange-500/20 flex items-center justify-center p-2 hover:border-[#ffa116] hover:bg-[#ffa116]/20 transition-all duration-300 shadow-md hover:scale-110" title="LeetCode Profile">
-                        <img src="assets/logos/leetcode.svg" alt="LeetCode" class="w-full h-full object-contain">
-                    </a>
-
-                    <!-- USER LINK HERE: Add your GeeksforGeeks profile URL below in href -->
-                    <a href="#" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-[#121215] border border-orange-500/20 flex items-center justify-center p-2 hover:border-[#2f8d46] hover:bg-[#2f8d46]/20 transition-all duration-300 shadow-md hover:scale-110" title="GeeksforGeeks Profile">
+                    <a href="https://www.geeksforgeeks.org/user/shreyadesvkit/" target="_blank" rel="noopener noreferrer" class="w-11 h-11 rounded-full bg-[#141416] border border-[#262626] flex items-center justify-center p-2.5 hover:border-[#2f8d46] hover:bg-[#2f8d46]/10 transition-all duration-300 shadow-md hover:scale-110" title="GeeksforGeeks Profile">
                         <img src="assets/logos/gfg.svg" alt="GeeksforGeeks" class="w-full h-full object-contain">
                     </a>
 
-                    <a href="mailto:shreyadeshmukh258@gmail.com" class="w-10 h-10 rounded-full bg-[#121215] border border-orange-500/20 flex items-center justify-center text-slate-300 hover:text-black hover:bg-[#ff6b00] hover:border-[#ff6b00] transition-all duration-300 shadow-md hover:scale-110" title="Email Shreya">
-                        <i class="fa-solid fa-envelope text-sm"></i>
+                    <a href="https://leetcode.com/u/shreyA_2508/" target="_blank" rel="noopener noreferrer" class="w-11 h-11 rounded-full bg-[#141416] border border-[#262626] flex items-center justify-center p-2.5 hover:border-[#ffa116] hover:bg-[#ffa116]/10 transition-all duration-300 shadow-md hover:scale-110" title="LeetCode Profile">
+                        <img src="assets/logos/leetcode.svg" alt="LeetCode" class="w-full h-full object-contain">
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/shreya-deshmukh-13368a3a7/" target="_blank" rel="noopener noreferrer" class="w-11 h-11 rounded-full bg-[#141416] border border-[#262626] flex items-center justify-center p-2.5 hover:border-[#0076b2] hover:bg-[#0076b2]/10 transition-all duration-300 shadow-md hover:scale-110" title="LinkedIn Profile">
+                        <img src="assets/logos/linkedin.svg" alt="LinkedIn" class="w-full h-full object-contain">
                     </a>
                 </div>
             </div>
 
-            <!-- Right Profile Image Container (Kept User's Photo with Glowing Black & Orange Ring) -->
-            <div class="flex-1 flex justify-center lg:justify-center lg:-translate-x-6" data-aos="fade-left">
-                <div class="relative">
-                    
-                    <!-- Decorative Floating Tech Badge 1 -->
-                    <div class="absolute -top-3 -left-3 sm:-top-5 sm:-left-6 z-20 px-3.5 py-2 rounded-2xl bg-[#0f0f13]/95 border border-orange-500/40 shadow-xl flex items-center gap-2.5 backdrop-blur-md animate-bounce duration-1000">
-                        <img src="assets/logos/nodejs.svg" alt="Node.js" class="w-6 h-6 object-contain">
-                        <div>
-                            <p class="text-[10px] text-slate-400 leading-none">Backend</p>
-                            <p class="text-xs font-bold text-white leading-tight">Node & Express</p>
-                        </div>
-                    </div>
-
-                    <!-- Decorative Floating Tech Badge 2 -->
-                    <div class="absolute -bottom-3 -right-3 sm:-bottom-5 sm:-right-4 z-20 px-3.5 py-2 rounded-2xl bg-[#0f0f13]/95 border border-orange-500/40 shadow-xl flex items-center gap-2.5 backdrop-blur-md">
-                        <img src="assets/logos/java.svg" alt="Java" class="w-6 h-6 object-contain">
-                        <div>
-                            <p class="text-[10px] text-slate-400 leading-none">Proficient</p>
-                            <p class="text-xs font-bold text-white leading-tight">Java & DSA</p>
-                        </div>
-                    </div>
-
-                    <!-- Circular Photo with Glowing Orange Halo -->
-                    <div class="profile-halo w-64 h-64 sm:w-80 sm:h-80 md:w-96 md:h-96 rounded-full p-2 bg-gradient-to-tr from-[#ff6b00] via-[#ff8c00] to-black shadow-[0_0_60px_rgba(255,107,0,0.35)]">
-                        <div class="w-full h-full rounded-full overflow-hidden border-4 border-[#070708] bg-[#070708]">
-                            <img src="assets/shreya_real_2.jpg" alt="Shreya Deshmukh" class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500">
-                        </div>
-                    </div>
+            <!-- Right Profile Image: Exact Match to Reference Design with Amber Circular Disc Backdrop -->
+            <div class="flex-1 flex justify-center lg:justify-end items-end relative" data-aos="fade-left">
+                <div class="relative w-full max-w-[440px] sm:max-w-[480px] lg:max-w-[530px] flex justify-center lg:justify-end items-end">
+                    <img src="assets/shreya_hero_final.png" alt="Shreya Deshmukh" class="w-full h-auto object-contain select-none pointer-events-none drop-shadow-2xl">
                 </div>
             </div>
 
@@ -638,7 +589,7 @@
         </div>
     </section>
 
-    <!-- PROJECTS SECTION (Accurate from Resume with Tech Stack Badges) -->
+    <!-- PROJECTS SECTION (Accurate from Updated Resume with Tech Stack Badges) -->
     <section id="projects" class="py-24 px-6 bg-[#09090c] border-y border-orange-500/10">
         <div class="max-w-7xl mx-auto space-y-16">
             
@@ -649,7 +600,7 @@
                     Highlighted <span class="text-orange-gradient">Projects</span>
                 </h2>
                 <p class="text-slate-400 text-sm sm:text-base max-w-xl mx-auto">
-                    Real-world engineering projects demonstrating full stack development and hardware automation.
+                    Full stack and AI-powered web applications built with modern MERN architecture, real-time websockets, and intelligent automation.
                 </p>
                 <div class="w-20 h-1 bg-[#ff6b00] mx-auto rounded-full"></div>
             </div>
@@ -657,26 +608,26 @@
             <!-- Project Cards Grid -->
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
                 
-                <!-- Project 1: Animal Intrusion Detection and Repellent System -->
+                <!-- Project 1: InterviewAce AI -->
                 <div class="glass-panel p-8 sm:p-10 rounded-3xl space-y-7 hover-card-effect border-t-4 border-t-[#ff6b00] flex flex-col justify-between" data-aos="fade-up" data-aos-delay="100">
                     <div class="space-y-6">
                         
                         <div class="flex flex-wrap items-center justify-between gap-3">
                             <span class="px-3.5 py-1 rounded-full bg-orange-500/15 border border-orange-500/30 text-[#ff6b00] text-xs font-bold uppercase tracking-wider">
-                                IoT & Embedded Automation
+                                AI & MERN Stack
                             </span>
                             <div class="flex items-center gap-2 text-slate-400 text-sm">
-                                <i class="fa-solid fa-microchip text-[#ff6b00]"></i>
-                                <span>Hardware + Software</span>
+                                <i class="fa-solid fa-wand-magic-sparkles text-[#ff6b00]"></i>
+                                <span>AI Mock Interviewer</span>
                             </div>
                         </div>
 
                         <div class="space-y-3">
                             <h3 class="text-2xl sm:text-3xl font-bold font-heading text-white">
-                                Animal Intrusion Detection and Repellent System
+                                InterviewAce AI — Intelligent Interview Platform
                             </h3>
                             <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-                                Automated real-time perimeter protection system designed to prevent wildlife trespassing, protecting agricultural farms and properties safely.
+                                AI-powered interview platform that extracts candidate skills from uploaded resumes to dynamically generate personalized interview questions and evaluate responses in real time.
                             </p>
                         </div>
 
@@ -684,96 +635,32 @@
                         <div class="space-y-2.5 text-sm text-slate-300">
                             <div class="flex items-start gap-2.5">
                                 <i class="fa-solid fa-circle-check text-[#ff6b00] mt-1 shrink-0"></i>
-                                <span>Developed an automated system using motion sensors and a microcontroller to monitor restricted areas in real time.</span>
+                                <span>Developed an AI-powered interview platform that extracts skills from uploaded resumes to generate personalized interview questions.</span>
                             </div>
                             <div class="flex items-start gap-2.5">
                                 <i class="fa-solid fa-circle-check text-[#ff6b00] mt-1 shrink-0"></i>
-                                <span>Implemented detection logic to identify animal movement and trigger repellent mechanisms such as buzzer alarms.</span>
+                                <span>Implemented voice-based and text-based answer submission for an interactive interview experience.</span>
                             </div>
                             <div class="flex items-start gap-2.5">
                                 <i class="fa-solid fa-circle-check text-[#ff6b00] mt-1 shrink-0"></i>
-                                <span>Improved safety and reduced crop/property damage without harming animals while minimizing manual monitoring.</span>
+                                <span>Integrated AI-driven answer evaluation to identify candidates' strengths, weaknesses, and areas for improvement.</span>
+                            </div>
+                            <div class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-[#ff6b00] mt-1 shrink-0"></i>
+                                <span>Built secure REST APIs using Node.js and Express.js, with MongoDB for data storage and JWT for authentication.</span>
                             </div>
                         </div>
 
                         <!-- Tech Stack Logos / Badges -->
                         <div class="pt-2">
-                            <p class="text-xs text-slate-400 uppercase font-bold tracking-wider mb-2.5">Tech Stack & Hardware:</p>
+                            <p class="text-xs text-slate-400 uppercase font-bold tracking-wider mb-2.5">Tech Stack & Tools:</p>
                             <div class="flex flex-wrap gap-2.5">
                                 <span class="px-3 py-1.5 rounded-xl bg-black border border-slate-800 text-xs text-slate-200 flex items-center gap-2">
-                                    <img src="assets/logos/c.svg" alt="Embedded C" class="w-4 h-4 object-contain"> Embedded C
+                                    <i class="fa-solid fa-brain text-[#FF7900]"></i> AI / NLP
                                 </span>
                                 <span class="px-3 py-1.5 rounded-xl bg-black border border-slate-800 text-xs text-slate-200 flex items-center gap-2">
-                                    <img src="assets/logos/arduino.svg" alt="Microcontroller" class="w-4 h-4 object-contain"> Microcontroller
+                                    <img src="assets/logos/react.svg" alt="React" class="w-4 h-4 object-contain"> React.js
                                 </span>
-                                <span class="px-3 py-1.5 rounded-xl bg-black border border-slate-800 text-xs text-slate-200 flex items-center gap-2">
-                                    <i class="fa-solid fa-satellite-dish text-orange-400"></i> Motion Sensors
-                                </span>
-                                <span class="px-3 py-1.5 rounded-xl bg-black border border-slate-800 text-xs text-slate-200 flex items-center gap-2">
-                                    <i class="fa-solid fa-bell text-orange-400"></i> Buzzer Alarms
-                                </span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Action Buttons -->
-                    <div class="pt-6 border-t border-slate-800/80 flex flex-wrap gap-4">
-                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn-orange px-6 py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider flex items-center gap-2">
-                            <i class="fa-brands fa-github text-sm"></i> View Code
-                        </a>
-                        <a href="#contact" class="btn-orange-outline px-6 py-2.5 rounded-xl text-xs font-semibold uppercase tracking-wider flex items-center gap-2">
-                            <i class="fa-solid fa-diagram-project text-xs"></i> Project Details
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Project 2: Voting App — Node.js, Express.js, MongoDB, JWT -->
-                <div class="glass-panel p-8 sm:p-10 rounded-3xl space-y-7 hover-card-effect border-t-4 border-t-[#ff6b00] flex flex-col justify-between" data-aos="fade-up" data-aos-delay="200">
-                    <div class="space-y-6">
-                        
-                        <div class="flex flex-wrap items-center justify-between gap-3">
-                            <span class="px-3.5 py-1 rounded-full bg-orange-500/15 border border-orange-500/30 text-[#ff6b00] text-xs font-bold uppercase tracking-wider">
-                                Full Stack Web Application
-                            </span>
-                            <div class="flex items-center gap-2 text-slate-400 text-sm">
-                                <i class="fa-solid fa-shield-halved text-[#ff6b00]"></i>
-                                <span>Role-Based Auth (JWT)</span>
-                            </div>
-                        </div>
-
-                        <div class="space-y-3">
-                            <h3 class="text-2xl sm:text-3xl font-bold font-heading text-white">
-                                Voting App — Secure Online Election System
-                            </h3>
-                            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-                                Robust online voting architecture built with secure cryptographic hashing, JWT authorization, REST endpoints, and MongoDB persistence.
-                            </p>
-                        </div>
-
-                        <!-- Highlights from Resume -->
-                        <div class="space-y-2.5 text-sm text-slate-300">
-                            <div class="flex items-start gap-2.5">
-                                <i class="fa-solid fa-circle-check text-[#ff6b00] mt-1 shrink-0"></i>
-                                <span>Built a secure online voting system with authentication and role-based access control (Admin & Voter roles).</span>
-                            </div>
-                            <div class="flex items-start gap-2.5">
-                                <i class="fa-solid fa-circle-check text-[#ff6b00] mt-1 shrink-0"></i>
-                                <span>Implemented candidate management and live vote tracking features with duplicate-vote prevention.</span>
-                            </div>
-                            <div class="flex items-start gap-2.5">
-                                <i class="fa-solid fa-circle-check text-[#ff6b00] mt-1 shrink-0"></i>
-                                <span>Secured user passwords using bcrypt hashing and protected sensitive endpoints with JWT tokens.</span>
-                            </div>
-                            <div class="flex items-start gap-2.5">
-                                <i class="fa-solid fa-circle-check text-[#ff6b00] mt-1 shrink-0"></i>
-                                <span>Developed RESTful APIs using Node.js, Express.js, and MongoDB for structured schema management.</span>
-                            </div>
-                        </div>
-
-                        <!-- Tech Stack Logos / Badges -->
-                        <div class="pt-2">
-                            <p class="text-xs text-slate-400 uppercase font-bold tracking-wider mb-2.5">Tech Stack Logos:</p>
-                            <div class="flex flex-wrap gap-2.5">
                                 <span class="px-3 py-1.5 rounded-xl bg-black border border-slate-800 text-xs text-slate-200 flex items-center gap-2">
                                     <img src="assets/logos/nodejs.svg" alt="Node.js" class="w-4 h-4 object-contain"> Node.js
                                 </span>
@@ -784,7 +671,10 @@
                                     <img src="assets/logos/mongodb.svg" alt="MongoDB" class="w-4 h-4 object-contain"> MongoDB
                                 </span>
                                 <span class="px-3 py-1.5 rounded-xl bg-black border border-slate-800 text-xs text-slate-200 flex items-center gap-2">
-                                    <img src="assets/logos/jwt.svg" alt="JWT" class="w-4 h-4 object-contain"> JWT & Auth
+                                    <img src="assets/logos/jwt.svg" alt="JWT" class="w-4 h-4 object-contain"> JWT Auth
+                                </span>
+                                <span class="px-3 py-1.5 rounded-xl bg-black border border-slate-800 text-xs text-slate-200 flex items-center gap-2">
+                                    <img src="assets/logos/cloudinary.svg" alt="Cloudinary" class="w-4 h-4 object-contain"> Cloudinary
                                 </span>
                             </div>
                         </div>
@@ -792,11 +682,91 @@
 
                     <!-- Action Buttons -->
                     <div class="pt-6 border-t border-slate-800/80 flex flex-wrap gap-4">
-                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn-orange px-6 py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider flex items-center gap-2">
+                        <a href="https://github.com/shreyadeshmukh258" target="_blank" rel="noopener noreferrer" class="btn-orange px-6 py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider flex items-center gap-2">
                             <i class="fa-brands fa-github text-sm"></i> View Source
                         </a>
                         <a href="#contact" class="btn-orange-outline px-6 py-2.5 rounded-xl text-xs font-semibold uppercase tracking-wider flex items-center gap-2">
-                            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i> Live Demo
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i> Project Details
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2: SeatSync — Smart Library Management System -->
+                <div class="glass-panel p-8 sm:p-10 rounded-3xl space-y-7 hover-card-effect border-t-4 border-t-[#ff6b00] flex flex-col justify-between" data-aos="fade-up" data-aos-delay="200">
+                    <div class="space-y-6">
+                        
+                        <div class="flex flex-wrap items-center justify-between gap-3">
+                            <span class="px-3.5 py-1 rounded-full bg-orange-500/15 border border-orange-500/30 text-[#ff6b00] text-xs font-bold uppercase tracking-wider">
+                                Real-Time MERN & IoT
+                            </span>
+                            <div class="flex items-center gap-2 text-slate-400 text-sm">
+                                <i class="fa-solid fa-qrcode text-[#ff6b00]"></i>
+                                <span>QR Code & Socket.IO</span>
+                            </div>
+                        </div>
+
+                        <div class="space-y-3">
+                            <h3 class="text-2xl sm:text-3xl font-bold font-heading text-white">
+                                SeatSync — Smart Library Management System
+                            </h3>
+                            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                                Real-time library seat reservation and automated management ecosystem enabling students to verify live seat availability, book spaces, and check-in via QR tokens.
+                            </p>
+                        </div>
+
+                        <!-- Highlights from Resume -->
+                        <div class="space-y-2.5 text-sm text-slate-300">
+                            <div class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-[#ff6b00] mt-1 shrink-0"></i>
+                                <span>Developed a real-time library seat reservation system enabling students to check seat availability, book seats, and manage reservations.</span>
+                            </div>
+                            <div class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-[#ff6b00] mt-1 shrink-0"></i>
+                                <span>Implemented QR code-based check-in and token generation to support seat verification and reservation tracking.</span>
+                            </div>
+                            <div class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-[#ff6b00] mt-1 shrink-0"></i>
+                                <span>Integrated automated reservation expiry and waitlist management to improve seat utilization and handle unavailable seats efficiently.</span>
+                            </div>
+                            <div class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-[#ff6b00] mt-1 shrink-0"></i>
+                                <span>Built dedicated librarian APIs for managing seats, students, and reservations, with real-time updates using Socket.IO.</span>
+                            </div>
+                        </div>
+
+                        <!-- Tech Stack Logos / Badges -->
+                        <div class="pt-2">
+                            <p class="text-xs text-slate-400 uppercase font-bold tracking-wider mb-2.5">Tech Stack & Tools:</p>
+                            <div class="flex flex-wrap gap-2.5">
+                                <span class="px-3 py-1.5 rounded-xl bg-black border border-slate-800 text-xs text-slate-200 flex items-center gap-2">
+                                    <img src="assets/logos/react.svg" alt="React" class="w-4 h-4 object-contain"> React.js
+                                </span>
+                                <span class="px-3 py-1.5 rounded-xl bg-black border border-slate-800 text-xs text-slate-200 flex items-center gap-2">
+                                    <img src="assets/logos/nodejs.svg" alt="Node.js" class="w-4 h-4 object-contain"> Node.js
+                                </span>
+                                <span class="px-3 py-1.5 rounded-xl bg-black border border-slate-800 text-xs text-slate-200 flex items-center gap-2">
+                                    <img src="assets/logos/express.svg" alt="Express.js" class="w-4 h-4 object-contain"> Express.js
+                                </span>
+                                <span class="px-3 py-1.5 rounded-xl bg-black border border-slate-800 text-xs text-slate-200 flex items-center gap-2">
+                                    <img src="assets/logos/mongodb.svg" alt="MongoDB" class="w-4 h-4 object-contain"> MongoDB
+                                </span>
+                                <span class="px-3 py-1.5 rounded-xl bg-black border border-slate-800 text-xs text-slate-200 flex items-center gap-2">
+                                    <img src="assets/logos/socketio.svg" alt="Socket.IO" class="w-4 h-4 object-contain"> Socket.IO
+                                </span>
+                                <span class="px-3 py-1.5 rounded-xl bg-black border border-slate-800 text-xs text-slate-200 flex items-center gap-2">
+                                    <img src="assets/logos/qrcode.svg" alt="QR Codes" class="w-4 h-4 object-contain"> QR Codes
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="pt-6 border-t border-slate-800/80 flex flex-wrap gap-4">
+                        <a href="https://github.com/shreyadeshmukh258" target="_blank" rel="noopener noreferrer" class="btn-orange px-6 py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider flex items-center gap-2">
+                            <i class="fa-brands fa-github text-sm"></i> View Source
+                        </a>
+                        <a href="#contact" class="btn-orange-outline px-6 py-2.5 rounded-xl text-xs font-semibold uppercase tracking-wider flex items-center gap-2">
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i> Project Details
                         </a>
                     </div>
                 </div>
@@ -1210,18 +1180,18 @@
 
                 <div>
                     <h4 class="text-orange-400 font-bold uppercase text-xs">Technical Skills</h4>
-                    <p class="text-xs"><strong>Languages:</strong> C, Java, JavaScript, SQL, Basic Python</p>
+                    <p class="text-xs"><strong>Languages:</strong> C, Java, JavaScript, SQL</p>
                     <p class="text-xs"><strong>Frontend:</strong> HTML5, CSS3, Bootstrap, Tailwind CSS, React.js</p>
-                    <p class="text-xs"><strong>Backend & DB:</strong> Node.js, Express.js, MongoDB, MySQL, JWT</p>
-                    <p class="text-xs"><strong>Tools:</strong> VS Code, DevC++, IntelliJ IDEA, Canva, Postman, Git, GitHub</p>
+                    <p class="text-xs"><strong>Backend & DB:</strong> Node.js, Express.js, MongoDB, MySQL</p>
+                    <p class="text-xs"><strong>Developer Tools:</strong> VS Code, DevC++, IntelliJ IDEA, Canva, Postman, Git, GitHub, System Design</p>
                 </div>
 
                 <div>
                     <h4 class="text-orange-400 font-bold uppercase text-xs">Projects</h4>
-                    <p class="font-semibold text-white text-xs">1. Animal Intrusion Detection and Repellent System</p>
-                    <p class="text-xs text-slate-400 pb-1">Automated motion-sensor system with microcontroller buzzer repellent logic.</p>
-                    <p class="font-semibold text-white text-xs">2. Voting App — Node.js, Express.js, MongoDB, JWT</p>
-                    <p class="text-xs text-slate-400">Secure online voting platform with bcrypt password hashing and candidate management.</p>
+                    <p class="font-semibold text-white text-xs">1. InterviewAce AI — MERN Stack, AI, JWT, Cloudinary</p>
+                    <p class="text-xs text-slate-400 pb-1">AI-powered interview platform extracting resume skills to generate dynamic questions and evaluate candidate responses in real time.</p>
+                    <p class="font-semibold text-white text-xs">2. SeatSync — Smart Library Management System (MERN Stack, QR Codes, Socket.IO)</p>
+                    <p class="text-xs text-slate-400">Real-time library seat reservation system with live availability, QR check-in, token generation, and waitlist management.</p>
                 </div>
 
                 <div>
